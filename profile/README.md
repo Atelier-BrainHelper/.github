@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Atelier-BrainHelper/atelier-desktop/main/assets/app-icon/icon-1024.png" alt="Atelier's icon" width="96">
+  <img src="https://raw.githubusercontent.com/atelier-workspace/atelier-desktop/main/assets/app-icon/icon-1024.png" alt="Atelier's icon" width="96">
 </p>
 
 <h3 align="center">Atelier</h3>
@@ -19,6 +19,6 @@ It runs on **macOS** and **Linux**.
 It is an **early alpha**: used every day by the people who build it, and
 changing quickly.
 
-- 📥 **[Download the latest version](https://github.com/Atelier-BrainHelper/atelier-desktop/releases)**
-- 🖥️ **[atelier-desktop](https://github.com/Atelier-BrainHelper/atelier-desktop)**: the desktop app
-- 🐞 **[Report a problem](https://github.com/Atelier-BrainHelper/atelier-desktop/issues)**
+- 📥 **[Download the latest version](https://github.com/atelier-workspace/atelier-desktop/releases)**
+- 🖥️ **[atelier-desktop](https://github.com/atelier-workspace/atelier-desktop)**: the desktop app
+- 🐞 **[Report a problem](https://github.com/atelier-workspace/atelier-desktop/issues)**
